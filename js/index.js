@@ -25,6 +25,7 @@ $(function () {
     }
 
     initLangSwitch();
+    applyLang(currentLang);
 
     $('.head-con .lang a').click(function () {
         var index = $(this).index();
