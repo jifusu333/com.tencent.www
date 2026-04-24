@@ -57,7 +57,8 @@ $(function () {
     applyLang(currentLang);
 
     $('.head-con .lang a').click(function () {
-        var index = $(this).index();
+        var $langBtns = $('.head-con .lang a');
+        var index = $langBtns.index(this);
         var lang = 'zh-cn';
         if (index === 1) {
             lang = 'zh-tw';
