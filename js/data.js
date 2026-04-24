@@ -943,3 +943,90 @@ var tocPopData = {
         }
     ]
 }
+
+var navData = {
+    "zh-cn": {
+        "nav": [
+            {
+                "title": "简介",
+                "sub": ["公司简介", "愿景及使命", "发展历程", "业务架构", "管理团队", "企业文化", "办公地点"]
+            },
+            {
+                "title": "业务",
+                "sub": ["面向用户", "面向企业", "创新科技"]
+            },
+            {
+                "title": "员工",
+                "sub": ["人才发展", "腾讯学院", "工作环境", "员工活动"]
+            },
+            {
+                "title": "企业责任",
+                "sub": ["全球战役", "践行承诺", "支持善举", "鼓励创新", "企业社会责任报告"]
+            },
+            {
+                "title": "投资者",
+                "sub": ["财务新闻", "公告及财务报告", "业绩电话会及路演", "投资者工具包", "证券及债券信息", "企业管治"]
+            },
+            {
+                "title": "媒体",
+                "sub": ["企业动态", "财务新闻", "腾讯视角", "媒体资料库"]
+            }
+        ]
+    },
+    "zh-tw": {
+        "nav": [
+            {
+                "title": "簡介",
+                "sub": ["公司簡介", "願景及使命", "發展歷程", "業務架構", "管理團隊", "企業文化", "辦工地點"]
+            },
+            {
+                "title": "業務",
+                "sub": ["面向用戶", "面向企業", "創新科技"]
+            },
+            {
+                "title": "員工",
+                "sub": ["人才發展", "騰訊學院", "工作環境", "員工活動"]
+            },
+            {
+                "title": "企業責任",
+                "sub": ["全球戰役", "踐行承諾", "支持善舉", "鼓勵創新", "企業社會責任報告"]
+            },
+            {
+                "title": "投資者",
+                "sub": ["財務新聞", "公告及財務報告", "業績電話會及路演", "投資者工具包", "證券及債券信息", "企業管治"]
+            },
+            {
+                "title": "媒體",
+                "sub": ["企業動態", "財務新聞", "騰訊視角", "媒體資料庫"]
+            }
+        ]
+    },
+    "en": {
+        "nav": [
+            {
+                "title": "About",
+                "sub": ["Company Overview", "Vision & Mission", "Milestones", "Business Structure", "Management Team", "Corporate Culture", "Office Locations"]
+            },
+            {
+                "title": "Business",
+                "sub": ["For Consumers", "For Enterprises", "Innovation & Tech"]
+            },
+            {
+                "title": "Careers",
+                "sub": ["Talent Development", "Tencent Academy", "Work Environment", "Employee Activities"]
+            },
+            {
+                "title": "Corporate Responsibility",
+                "sub": ["Global Initiatives", "Keeping Commitments", "Supporting Good Causes", "Fostering Innovation", "CSR Report"]
+            },
+            {
+                "title": "Investors",
+                "sub": ["Financial News", "Announcements & Reports", "Earnings Calls & Roadshows", "Investor Kit", "Securities & Bond Info", "Corporate Governance"]
+            },
+            {
+                "title": "Media",
+                "sub": ["Company Updates", "Financial News", "Tencent Perspectives", "Media Library"]
+            }
+        ]
+    }
+}

@@ -367,4 +367,47 @@
 .footer-bottom .copyright .cr_br {
   display: none;
 }
+
+.back-to-top {
+  position: fixed;
+  right: 50px;
+  bottom: 80px;
+  width: 50px;
+  height: 50px;
+  background-color: #0052d9;
+  border-radius: 4px;
+  cursor: pointer;
+  z-index: 100;
+  opacity: 0;
+  visibility: hidden;
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.back-to-top:hover {
+  background-color: #0042b0;
+}
+
+.back-to-top::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 12px solid #fff;
+}
 /*# sourceMappingURL=base.css.map */
